@@ -423,7 +423,7 @@ if submitted:
     }
 
     input_df = pd.DataFrame([passenger])
-    input_encoded = pd.get_dummies(input_df, drop_first=True)
+    input_encoded = pd.get_dummies(input_df)
     input_encoded = input_encoded.reindex(columns=feature_columns, fill_value=0)
     input_scaled = scaler.transform(input_encoded)
 
