@@ -35,7 +35,7 @@ I trained and evaluated the following classification algorithms:
 
 **Best Performing Model:** XGBoost
 
-**Test Accuracy:** 96.31%
+**Test Accuracy:** 96.34%
 
 ## Streamlit Web Application
 
@@ -88,6 +88,6 @@ The application will open in your browser at the local URL provided by Streamlit
 
 ## Results
 
-Among the classification models evaluated, XGBoost achieved the highest test accuracy of approximately **96.31%**.
+Among the classification models evaluated, XGBoost achieved the highest test accuracy of approximately **96.34%**.
 
 Through this project, I gained practical experience in data preprocessing, classification algorithms, model evaluation, and deploying a Machine Learning application using Streamlit.
