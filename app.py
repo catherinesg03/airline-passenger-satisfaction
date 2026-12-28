@@ -286,7 +286,7 @@ with form_col, st.container(key="sheet"):
     left, right = st.columns(2)
     with left:
         gender = choice("Gender", ["Female", "Male"], "Female")
-        age = st.number_input("Age", min_value=7, max_value=100, value=35)
+        age = st.number_input("Age", min_value=7, max_value=85, value=35)
     with right:
         customer_type = choice("Customer Type", ["First-time", "Returning"], "First-time")
         travel_type = choice("Type of Travel", ["Business", "Personal"], "Business")
